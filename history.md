@@ -16,3 +16,5 @@ One line per published post, newest at the bottom. The daily task reads this bef
 | 2026-10-11 | 17:00 | guest | M3 this-or-that · 1 four hours, fully booked | Apat na oras. Fully booked pala. | time stamp | big clock + Messenger thread | 3 weeks before Undas | - | 10s reel, sound chill seed 20261011 |
 | 2026-10-17 | 14:45 | owner | M1 own-pain count · 3/0 scattered records, double booked | Nasa ref ang Undas mo. | flat fact | sticky notes on a fridge + DOBLE stamp | Undas | - | 10s reel, sound warm seed 20261017 |
 | 2026-10-17 | 15:15 | spotlight | M2 storytime · 8 The Grey Rental House | May kusina. Sino'ng taga-luto? | overheard line | full-bleed kitchen photo + barkada GC bubbles | kitchen / barkada | lead 1787770213030, +1787770214217, +1787770213036 | image + 2 photos |
+| 2026-10-22 | 15:30 | owner | M5 save-worthy utility · 2 repeated questions | 3 sagot na lagi mong tina-type ulit. | specific count | numbered checklist card | Undas season | - | image |
+| 2026-10-22 | 19:00 | guest | M4 barkada roles · 15 weekday staycation | Puno ang weekend. Martes na lang. | dati/ngayon-ish verdict | 4 barkada role cards | after Undas, Nov 3 | - | image |
